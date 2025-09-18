@@ -1,0 +1,87 @@
+{"level":"info","message":"Database initialized successfully with all tables and indexes created","service":"url-shortener","timestamp":"2025-09-18 11:46:55"}
+{"level":"info","message":"Database connection established successfully","service":"url-shortener","timestamp":"2025-09-18 11:46:55"}
+{"level":"info","message":"🚀 URL Shortener Service started successfully!","service":"url-shortener","timestamp":"2025-09-18 11:46:55"}
+{"level":"info","message":"📍 Server running on http://localhost:3000","service":"url-shortener","timestamp":"2025-09-18 11:46:55"}
+{"level":"info","message":"🌐 Environment: development","service":"url-shortener","timestamp":"2025-09-18 11:46:55"}
+{"level":"info","message":"📊 Base URL: http://localhost:3000","service":"url-shortener","timestamp":"2025-09-18 11:46:55"}
+{"ip":"::1","level":"info","message":"GET /api/v1/health","service":"url-shortener","timestamp":"2025-09-18 11:47:19","userAgent":"Mozilla/5.0 (Windows NT; Windows NT 10.0; en-IN) WindowsPowerShell/5.1.26100.6584"}
+{"level":"info","message":"GET /api/v1/health - 200 - 13ms","service":"url-shortener","timestamp":"2025-09-18 11:47:19"}
+{"ip":"::1","level":"info","message":"GET /","service":"url-shortener","timestamp":"2025-09-18 11:52:19","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"}
+{"level":"info","message":"GET / - 200 - 5ms","service":"url-shortener","timestamp":"2025-09-18 11:52:19"}
+{"ip":"::1","level":"info","message":"GET /favicon.ico","referer":"http://localhost:3000/","service":"url-shortener","timestamp":"2025-09-18 11:52:19","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"}
+{"level":"info","message":"GET /favicon.ico - 404 - 7ms","service":"url-shortener","timestamp":"2025-09-18 11:52:19"}
+{"ip":"::1","level":"info","message":"GET /api/v1/health","service":"url-shortener","timestamp":"2025-09-18 11:52:27","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"}
+{"level":"info","message":"GET /api/v1/health - 200 - 5ms","service":"url-shortener","timestamp":"2025-09-18 11:52:27"}
+{"ip":"::1","level":"info","message":"GET /api/v1/health","service":"url-shortener","timestamp":"2025-09-18 11:53:19","userAgent":"Mozilla/5.0 (Windows NT; Windows NT 10.0; en-IN) WindowsPowerShell/5.1.26100.6584"}
+{"level":"info","message":"GET /api/v1/health - 200 - 2ms","service":"url-shortener","timestamp":"2025-09-18 11:53:19"}
+{"ip":"::1","level":"info","message":"POST /api/v1/shorten","service":"url-shortener","timestamp":"2025-09-18 11:53:29","userAgent":"Mozilla/5.0 (Windows NT; Windows NT 10.0; en-IN) WindowsPowerShell/5.1.26100.6584"}
+{"level":"info","message":"Created short URL: AHPUm09 for https://github.com/microsoft/vscode","service":"url-shortener","timestamp":"2025-09-18 11:53:29"}
+{"level":"info","message":"Short URL created successfully: AHPUm09","service":"url-shortener","timestamp":"2025-09-18 11:53:29"}
+{"level":"info","message":"POST /api/v1/shorten - 201 - 14ms","service":"url-shortener","timestamp":"2025-09-18 11:53:29"}
+{"ip":"::1","level":"info","message":"POST /api/v1/shorten","service":"url-shortener","timestamp":"2025-09-18 11:53:37","userAgent":"Mozilla/5.0 (Windows NT; Windows NT 10.0; en-IN) WindowsPowerShell/5.1.26100.6584"}
+{"level":"info","message":"Created short URL: nodejs-docs for https://nodejs.org","service":"url-shortener","timestamp":"2025-09-18 11:53:37"}
+{"level":"info","message":"Short URL created successfully: nodejs-docs","service":"url-shortener","timestamp":"2025-09-18 11:53:37"}
+{"level":"info","message":"POST /api/v1/shorten - 201 - 13ms","service":"url-shortener","timestamp":"2025-09-18 11:53:37"}
+{"ip":"::1","level":"info","message":"GET /nodejs-docs","service":"url-shortener","timestamp":"2025-09-18 11:53:45","userAgent":"Mozilla/5.0 (Windows NT; Windows NT 10.0; en-IN) WindowsPowerShell/5.1.26100.6584"}
+{"level":"info","message":"Click logged for shortcode: nodejs-docs","service":"url-shortener","timestamp":"2025-09-18 11:53:45"}
+{"level":"info","message":"Redirecting shortcode nodejs-docs to https://nodejs.org","service":"url-shortener","timestamp":"2025-09-18 11:53:45"}
+{"level":"info","message":"GET /nodejs-docs - 302 - 17ms","service":"url-shortener","timestamp":"2025-09-18 11:53:45"}
+{"ip":"::1","level":"info","message":"GET /api/v1/stats/nodejs-docs","service":"url-shortener","timestamp":"2025-09-18 11:53:54","userAgent":"Mozilla/5.0 (Windows NT; Windows NT 10.0; en-IN) WindowsPowerShell/5.1.26100.6584"}
+{"level":"info","message":"GET /api/v1/stats/nodejs-docs - 200 - 9ms","service":"url-shortener","timestamp":"2025-09-18 11:53:54"}
+{"ip":"::1","level":"info","message":"GET /api/v1/health","service":"url-shortener","timestamp":"2025-09-18 11:54:12","userAgent":"axios/1.12.2"}
+{"level":"info","message":"GET /api/v1/health - 200 - 2ms","service":"url-shortener","timestamp":"2025-09-18 11:54:12"}
+{"ip":"::1","level":"info","message":"GET /api/v1/health","service":"url-shortener","timestamp":"2025-09-18 11:54:12","userAgent":"axios/1.12.2"}
+{"level":"info","message":"GET /api/v1/health - 200 - 1ms","service":"url-shortener","timestamp":"2025-09-18 11:54:12"}
+{"ip":"::1","level":"info","message":"POST /api/v1/shorten","service":"url-shortener","timestamp":"2025-09-18 11:54:12","userAgent":"axios/1.12.2"}
+{"level":"info","message":"Created short URL: vw0J-p0 for https://github.com/microsoft/vscode","service":"url-shortener","timestamp":"2025-09-18 11:54:12"}
+{"level":"info","message":"Short URL created successfully: vw0J-p0","service":"url-shortener","timestamp":"2025-09-18 11:54:12"}
+{"level":"info","message":"POST /api/v1/shorten - 201 - 10ms","service":"url-shortener","timestamp":"2025-09-18 11:54:12"}
+{"ip":"::1","level":"info","message":"POST /api/v1/shorten","service":"url-shortener","timestamp":"2025-09-18 11:54:12","userAgent":"axios/1.12.2"}
+{"level":"info","message":"Created short URL: nodejs-official for https://nodejs.org","service":"url-shortener","timestamp":"2025-09-18 11:54:12"}
+{"level":"info","message":"Short URL created successfully: nodejs-official","service":"url-shortener","timestamp":"2025-09-18 11:54:12"}
+{"level":"info","message":"POST /api/v1/shorten - 201 - 8ms","service":"url-shortener","timestamp":"2025-09-18 11:54:12"}
+{"ip":"::1","level":"info","message":"GET /vw0J-p0","service":"url-shortener","timestamp":"2025-09-18 11:54:13","userAgent":"axios/1.12.2"}
+{"level":"info","message":"Click logged for shortcode: vw0J-p0","service":"url-shortener","timestamp":"2025-09-18 11:54:13"}
+{"level":"info","message":"Redirecting shortcode vw0J-p0 to https://github.com/microsoft/vscode","service":"url-shortener","timestamp":"2025-09-18 11:54:13"}
+{"level":"info","message":"GET /vw0J-p0 - 302 - 11ms","service":"url-shortener","timestamp":"2025-09-18 11:54:13"}
+{"ip":"::1","level":"info","message":"GET /api/v1/stats/vw0J-p0","service":"url-shortener","timestamp":"2025-09-18 11:54:13","userAgent":"axios/1.12.2"}
+{"level":"info","message":"GET /api/v1/stats/vw0J-p0 - 200 - 13ms","service":"url-shortener","timestamp":"2025-09-18 11:54:13"}
+{"ip":"::1","level":"info","message":"POST /api/v1/shorten","service":"url-shortener","timestamp":"2025-09-18 11:54:44","userAgent":"node"}
+{"level":"info","message":"Created short URL: Npfhygb for https://github.com/microsoft/vscode","service":"url-shortener","timestamp":"2025-09-18 11:54:44"}
+{"level":"info","message":"Short URL created successfully: Npfhygb","service":"url-shortener","timestamp":"2025-09-18 11:54:44"}
+{"level":"info","message":"POST /api/v1/shorten - 201 - 11ms","service":"url-shortener","timestamp":"2025-09-18 11:54:44"}
+{"ip":"::1","level":"info","message":"POST /api/v1/shorten","service":"url-shortener","timestamp":"2025-09-18 11:54:44","userAgent":"node"}
+{"level":"error","message":"Error in createShortUrl controller: Custom shortcode 'nodejs-docs' is already taken. Please choose another one.","service":"url-shortener","stack":"Error: Custom shortcode 'nodejs-docs' is already taken. Please choose another one.\n    at UrlService.createShortUrl (C:\\Users\\Mohamed Faiz\\Downloads\\url-shortner\\src\\services\\urlService.js:44:15)\n    at async UrlController.createShortUrl (C:\\Users\\Mohamed Faiz\\Downloads\\url-shortner\\src\\controllers\\urlController.js:25:22)","timestamp":"2025-09-18 11:54:44"}
+{"level":"info","message":"POST /api/v1/shorten - 409 - 4ms","service":"url-shortener","timestamp":"2025-09-18 11:54:44"}
+{"ip":"::1","level":"info","message":"POST /api/v1/shorten","service":"url-shortener","timestamp":"2025-09-18 11:55:55","userAgent":"axios/1.12.2"}
+{"level":"info","message":"Created short URL: pTliIi0 for https://github.com/microsoft/vscode","service":"url-shortener","timestamp":"2025-09-18 11:55:55"}
+{"level":"info","message":"Short URL created successfully: pTliIi0","service":"url-shortener","timestamp":"2025-09-18 11:55:55"}
+{"level":"info","message":"POST /api/v1/shorten - 201 - 8ms","service":"url-shortener","timestamp":"2025-09-18 11:55:55"}
+{"ip":"::1","level":"info","message":"POST /api/v1/shorten","service":"url-shortener","timestamp":"2025-09-18 11:55:55","userAgent":"axios/1.12.2"}
+{"level":"info","message":"Created short URL: nodejs-docs-demo for https://nodejs.org/en/docs/","service":"url-shortener","timestamp":"2025-09-18 11:55:55"}
+{"level":"info","message":"Short URL created successfully: nodejs-docs-demo","service":"url-shortener","timestamp":"2025-09-18 11:55:55"}
+{"level":"info","message":"POST /api/v1/shorten - 201 - 10ms","service":"url-shortener","timestamp":"2025-09-18 11:55:55"}
+{"ip":"::1","level":"info","message":"GET /api/v1/stats/pTliIi0","service":"url-shortener","timestamp":"2025-09-18 11:55:55","userAgent":"axios/1.12.2"}
+{"level":"info","message":"GET /api/v1/stats/pTliIi0 - 200 - 2ms","service":"url-shortener","timestamp":"2025-09-18 11:55:55"}
+{"ip":"::1","level":"info","message":"POST /api/v1/shorten","service":"url-shortener","timestamp":"2025-09-18 11:58:52","userAgent":"Mozilla/5.0 (Windows NT; Windows NT 10.0; en-IN) WindowsPowerShell/5.1.26100.6584"}
+{"level":"info","message":"Created short URL: google-search for https://www.google.com","service":"url-shortener","timestamp":"2025-09-18 11:58:52"}
+{"level":"info","message":"Short URL created successfully: google-search","service":"url-shortener","timestamp":"2025-09-18 11:58:52"}
+{"level":"info","message":"POST /api/v1/shorten - 201 - 12ms","service":"url-shortener","timestamp":"2025-09-18 11:58:52"}
+{"ip":"::1","level":"info","message":"GET /google-search","service":"url-shortener","timestamp":"2025-09-18 11:59:03","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"}
+{"level":"info","message":"Click logged for shortcode: google-search","service":"url-shortener","timestamp":"2025-09-18 11:59:03"}
+{"level":"info","message":"Redirecting shortcode google-search to https://www.google.com","service":"url-shortener","timestamp":"2025-09-18 11:59:03"}
+{"level":"info","message":"GET /google-search - 302 - 33ms","service":"url-shortener","timestamp":"2025-09-18 11:59:03"}
+{"ip":"::1","level":"info","message":"GET /api/v1/health","service":"url-shortener","timestamp":"2025-09-18 11:59:11","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"}
+{"level":"info","message":"GET /api/v1/health - 200 - 5ms","service":"url-shortener","timestamp":"2025-09-18 11:59:11"}
+{"ip":"::1","level":"info","message":"GET /api/v1/stats/google-search","service":"url-shortener","timestamp":"2025-09-18 11:59:29","userAgent":"Mozilla/5.0 (Windows NT; Windows NT 10.0; en-IN) WindowsPowerShell/5.1.26100.6584"}
+{"level":"info","message":"GET /api/v1/stats/google-search - 200 - 3ms","service":"url-shortener","timestamp":"2025-09-18 11:59:29"}
+{"ip":"::1","level":"info","message":"GET /","service":"url-shortener","timestamp":"2025-09-18 12:01:41","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"}
+{"level":"info","message":"GET / - 304 - 2ms","service":"url-shortener","timestamp":"2025-09-18 12:01:41"}
+{"level":"info","message":"Database initialized successfully with all tables and indexes created","service":"url-shortener","timestamp":"2025-09-18 12:07:56"}
+{"level":"info","message":"Database connection established successfully","service":"url-shortener","timestamp":"2025-09-18 12:07:56"}
+{"level":"info","message":"🚀 URL Shortener Service started successfully!","service":"url-shortener","timestamp":"2025-09-18 12:07:56"}
+{"level":"info","message":"📍 Server running on http://localhost:3000","service":"url-shortener","timestamp":"2025-09-18 12:07:56"}
+{"level":"info","message":"🌐 Environment: development","service":"url-shortener","timestamp":"2025-09-18 12:07:56"}
+{"level":"info","message":"📊 Base URL: http://localhost:3000","service":"url-shortener","timestamp":"2025-09-18 12:07:56"}
+{"ip":"::1","level":"info","message":"GET /","service":"url-shortener","timestamp":"2025-09-18 12:09:23","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"}
+{"level":"info","message":"GET / - 200 - 15ms","service":"url-shortener","timestamp":"2025-09-18 12:09:23"}
